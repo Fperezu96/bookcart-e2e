@@ -2,6 +2,8 @@
 
 Standalone Playwright and TypeScript regression suite for the [BookCart demo](https://bookcart.azurewebsites.net/). The workflow and selectors follow the [published BookCart application](https://github.com/AnkitSharma-007/BookCart).
 
+Project brief: [E2E testing for an e-commerce app on roadmap.sh](https://roadmap.sh/projects/e2e-test-ecommerce-app).
+
 ## Coverage
 
 | Area | Scenario | Evidence |
