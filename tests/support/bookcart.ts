@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import { expect, type Page, type Response } from '@playwright/test';
 
 export type Book = { bookId: number; title: string; category: string; price: number };
@@ -6,11 +6,15 @@ export type CartItem = { book: Book; quantity: number };
 
 export function newCustomer() {
   const suffix = randomUUID().replaceAll('-', '');
+  const uppercase = String.fromCharCode(randomInt(65, 91));
+  const lowercase = String.fromCharCode(randomInt(97, 123));
+  const digit = randomInt(10);
+  const password = `${uppercase}${lowercase}${digit}${randomBytes(16).toString('hex')}`;
   return {
     firstName: 'BookCart',
     lastName: 'Test',
     username: `qa${suffix.slice(0, 16)}`,
-    password: `BookQa1!${suffix.slice(16)}`,
+    password,
     gender: 'Female',
   };
 }
