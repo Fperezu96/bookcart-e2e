@@ -51,3 +51,5 @@ The HTML report is in `playwright-report/index.html`. The JUnit report is in `te
 ## Verification status
 
 The specified Azure host returned `NXDOMAIN` in public DNS and Chromium could not navigate to it. The tests were implemented against the published application. A green browser run requires the demo to resolve or an authorized deployment at `BOOKCART_BASE_URL`.
+
+See the [DNS blocker evidence](evidence/dns-block.md) for the checked hostname, Playwright output and reproduction commands.
